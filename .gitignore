@@ -1,0 +1,16 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Operating System files
+Thumbs.db
+desktop.ini
+
+# Large data files or logs (keeping the repo clean)
+*.pcap
+output.txt
